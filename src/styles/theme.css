@@ -1,0 +1,48 @@
+/* Tailwind directives require PostCSS/Tailwind in the build pipeline.
+   Commented out to avoid "Unknown at rule" errors in editors without that setup. */
+/* @tailwind base; */
+/* @tailwind components; */
+/* @tailwind utilities; */
+
+/* 🌈 Custom Theme Colors */
+:root {
+  --color-primary: #2563eb; /* blue-600 */
+  --color-secondary: #1e3a8a; /* blue-900 */
+  --color-accent: #f59e0b; /* amber-500 */
+  --color-bg: #f9fafb; /* gray-50 */
+  --color-text: #111827; /* gray-900 */
+}
+
+.dark {
+  --color-primary: #60a5fa; /* light blue */
+  --color-secondary: #93c5fd;
+  --color-accent: #fbbf24;
+  --color-bg: #111827;
+  --color-text: #f9fafb;
+}
+
+/* 🌐 Apply colors globally */
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Inter", sans-serif;
+}
+
+/* 🔘 Buttons */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-secondary);
+}
+
+/* 🪄 Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-primary);
+  font-weight: 700;
+}
